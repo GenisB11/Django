@@ -30,7 +30,7 @@ ALLOWED_HOSTS = ['*']
 
 # Application definition
 
-INSTALLED_APPS = ['polls'
+INSTALLED_APPS = ['polls',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
